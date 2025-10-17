@@ -1,0 +1,11 @@
+fun print_two(a, b) {
+	print a;
+	print b;
+}
+
+fun plus_1(a) {
+    return a + 1;
+}
+
+print_two(3, "yes");
+print plus_1(3);

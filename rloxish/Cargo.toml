@@ -1,0 +1,23 @@
+[package]
+name = "rlox1"
+version = "0.1.0"
+edition = "2024"
+
+[profile.release-with-debug]
+inherits = "release"
+debug = true
+
+[features]
+gc-log = ["ghostcollector/logging"]
+disassemble-log = []
+
+[dependencies]
+ahash = "0.8.11"
+annotate-snippets = "0.11.5"
+anstream = "0.6.18"
+itertools = "0.14.0"
+ordered-float = "5.0.0"
+unicode-ident = "1.0.18"
+ghostcollector = { path = "src/ghostcollector" }
+native_function_derive = { path = "src/bytecode/native_function_derive" }
+hashbrown = "0.15.3"

@@ -1,0 +1,18 @@
+fun make() {
+	class Doughnut {
+	  cook() {
+		print "Dunk in the fryer.";
+	  }
+	}
+
+	class Cruller < Doughnut {
+	  finish() {
+		print "Glaze with icing.";
+	  }
+	}
+	return Cruller;
+}
+
+var b = make()();
+b.cook();
+b.finish();

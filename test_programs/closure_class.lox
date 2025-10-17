@@ -1,0 +1,36 @@
+{
+	fun make_vector(x, y) {
+		fun get_x() {
+			return x;
+		}
+		fun get_y() {
+			return y;
+		}
+		fun add_vector(right) {
+			return make_vector(x + right("x")(), y + right("y")());
+		}
+		fun dispatch(method) {
+			if (method == "x") {
+				return get_x;
+			} 
+			if (method == "y") {
+				return get_y;
+			}
+			if (method == "add_vector") {
+				return add_vector;
+			}
+		}
+		return dispatch;
+	}
+
+	var a = make_vector(1, 2);
+	var b = make_vector(3, 4);
+	print a("x")();
+	print a("y")();
+	print b("x")();
+	print b("y")();
+
+	var c = a("add_vector")(b);
+	print c("x")();
+	print c("y")();
+}

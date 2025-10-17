@@ -1,0 +1,11 @@
+fun outer() {
+	var a = 1;
+	fun middle(b) {
+		fun inner(c) {
+			print a + b + c;
+		}
+		return inner;
+	}
+	middle(2)(3);
+}
+outer();

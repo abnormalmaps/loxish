@@ -1,0 +1,25 @@
+fun breakfast_tour() {
+	var place = "Denny's";
+	class Breakfast {
+		location() {
+			print "Breakfast is open at " + place + "!";
+		}
+		eat(dish) {
+			print "Eating " + dish + " at " + place + ".";
+		}
+		move(new_loc) {
+			place = new_loc;
+		}
+	}
+	var loc = Breakfast();
+	loc.location();
+	loc.eat("hash");
+	place = "Waffle House";
+	loc.location();
+	loc.eat("waffles");
+	return loc;
+}
+
+var loc = breakfast_tour();
+loc.move("IHOP");
+loc.eat("pancakes");

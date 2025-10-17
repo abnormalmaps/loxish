@@ -1,0 +1,8 @@
+fun outer(a) {
+	var b = 2;
+	fun inner(c) {
+		print a + b + c;
+	}
+	inner(3);
+}
+outer(1);

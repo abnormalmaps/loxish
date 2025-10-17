@@ -1,0 +1,15 @@
+class A {
+	doIt() {
+		print "Did it in A!";
+	}
+}
+
+class B < A {
+	doIt() {
+		super.doIt();
+		print "Did it in B!";
+	}
+}
+
+var b = B();
+b.doIt();

@@ -1,0 +1,14 @@
+{
+	var escape;
+	{
+		var ballast = 1;
+		var ballast2 = 1;
+		var b = 1;
+		fun funny() {
+			print b;
+		}
+		escape = funny;
+	}
+	escape();
+}
+
